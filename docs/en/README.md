@@ -1,4 +1,39 @@
-# Guides — English
+# Toolwisz — English
+
+### What is this?
+
+`Toolwisz` is a living documentation system, tightly coupled to this
+repository's code, that helps developers learn:
+
+- **Safe coding techniques** — input validation, least privilege, secret
+  handling, and secure dependency management.
+- **Isolation practices** — sandboxed execution, container hardening,
+  network segmentation, and process separation for untrusted code.
+
+### Structure
+
+```
+docs/
+├── en/          # English  — language page
+├── uk/          # Українська — language page + testing.md
+├── ur/          # اردو — language page
+├── pa/          # پنجابی — language page
+├── ps/          # پښتو — language page
+├── sd/          # سنڌي — language page
+└── guides/      # Codebase walkthroughs & examples (English, canonical)
+```
+
+Each language folder holds its language page — a translated overview plus an
+index linking to the guides. The guide files themselves live once, in
+`docs/guides/`, so links never break when a translation lands.
+
+### Contributing
+
+1. Fork the repo and create your branch (`git checkout -b fix/your-fix`).
+2. Add or update your language section.
+3. Open a pull request.
+
+---
 
 Guides are published in **English**. This folder is the language entry point; the guide files themselves live in [`docs/guides/`](../guides) and are linked from every language folder.
 
